@@ -10,6 +10,7 @@ An interactive math learning site for kids (and curious adults!) that explores t
 - **Sierpinski's Triangle** — Fractal visualization with chaos game animation
 - **Mersenne Primes** — Explore 2ᵖ − 1 and perfect numbers
 - **Connections** — See how all five topics link through powers and exponents
+- **0.999… = 1** — Five simple arguments (thirds, ninths pattern, algebra, zooming into the gap, squeezing a number in between) plus answers to common doubts
 
 ## Adding a New Topic
 
