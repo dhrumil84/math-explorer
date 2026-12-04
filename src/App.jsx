@@ -8,6 +8,7 @@ import PascalTab from './tabs/PascalTab.jsx';
 import SierpinskiTab from './tabs/SierpinskiTab.jsx';
 import MersenneTab from './tabs/MersenneTab.jsx';
 import ConnectionsTab from './tabs/ConnectionsTab.jsx';
+import PointNineTab from './tabs/PointNineTab.jsx';
 
 // ─── Tab Registry ───────────────────────────────────────
 // To add a new topic:
@@ -22,6 +23,7 @@ const TABS = [
   { id: "sierpinski", label: "Sierpinski", color: C.g, icon: "📐", component: SierpinskiTab },
   { id: "mersenne", label: "Mersenne", color: C.pk, icon: "🔢", component: MersenneTab },
   { id: "connections", label: "Connections", color: C.y, icon: "🔗", component: ConnectionsTab },
+  { id: "point-nine", label: "0.999… = 1", color: C.p, icon: "♾️", component: PointNineTab },
 ];
 
 export default function App() {
